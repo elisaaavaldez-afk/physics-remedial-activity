@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Search essential General Physics formulas, definitions, constants, and units.">
+  <title>Maester's Scrolls | Into the Known &amp; Unknown</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <nav class="navbar" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a class="brand" href="homepage.html" aria-label="Into the Known &amp; Unknown home">INTO THE KNOWN &amp; UNKNOWN</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="homepage.html">Home</a>
+        <a href="realms.html">The Five Realms</a>
+        <a href="simulations.html">The Simulation Chamber</a>
+        <a href="trials.html">Dragon's Trials</a>
+        <a href="counsel.html">The Maester's Counsel</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <div class="eyebrow">KEEP THE ESSENTIALS CLOSE</div>
+      <h1>MAESTER'S SCROLLS</h1>
+      <p>A searchable reference to formulas, key terms, units, and constants from the five Physics realms. Check what each symbol means and when a relationship is useful before applying it to a problem.</p>
+    </div>
+  </header>
+
+  <main class="page-content" id="main-content" tabindex="-1" data-filter-area>
+    <div class="container">
+      <div class="search-wrap">
+        <label class="resource-label" for="scroll-search">Search formulas and concepts</label>
+        <input class="search-field" id="scroll-search" type="search" data-filter-input placeholder="Try torque, gravitation, charge, or capacitance">
+      </div>
+      <p class="filter-empty" data-filter-empty hidden>No matching references. Try another term.</p>
+
+      <!-- Add new formula cards inside the matching realm's resource grid. -->
+      <section class="realm-section" aria-labelledby="scroll-north">
+        <h2 class="realm-heading" id="scroll-north"><span>I.</span> THE NORTHERN KINGDOM — Equilibrium and Rotational Motion</h2>
+        <div class="resource-grid">
+          <article class="resource-card" data-filter-item>
+            <h3>Conditions of Equilibrium</h3>
+            <span class="formula">ΣF<sub>net</sub> = 0 &nbsp; and &nbsp; Στ<sub>net</sub> = 0</span>
+            <p><strong>Meaning:</strong> The net force and net torque are both zero.</p>
+            <p><strong>Use:</strong> For an object with no linear or angular acceleration. Force is measured in newtons (N); torque in newton-metres (N·m).</p>
+          </article>
+          <article class="resource-card" data-filter-item>
+            <h3>Torque</h3>
+            <span class="formula">τ = rF sin θ</span>
+            <p><strong>Meaning:</strong> Rotational effect of a force about a pivot; θ is the angle between the position vector and force.</p>
+            <p><strong>Use:</strong> Use the perpendicular lever arm or the sine factor to find torque. SI unit: N·m.</p>
+          </article>
+          <article class="resource-card" data-filter-item>
+            <h3>Center of Mass</h3>
+            <span class="formula">x<sub>cm</sub> = (Σm<sub>i</sub>x<sub>i</sub>) / (Σm<sub>i</sub>)</span>
+            <p><strong>Meaning:</strong> The mass-weighted average position of a system.</p>
+            <p><strong>Use:</strong> For point masses along one axis; use the corresponding coordinate equation for other axes. Position is in metres (m).</p>
+          </article>
+          <article class="resource-card" data-filter-item>
+            <h3>Angular Momentum</h3>
+            <span class="formula">L = Iω</span>
+            <p><strong>Meaning:</strong> For rotation about a fixed axis, angular momentum L equals moment of inertia I times angular velocity ω.</p>
+            <p><strong>Use:</strong> If net external torque is zero, angular momentum is conserved. SI unit: kg·m²/s.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="realm-section" aria-labelledby="scroll-storm">
+        <h2 class="realm-heading" id="scroll-storm"><span>II.</span> THE STORMLANDS — Gravitation and Planetary Motion</h2>
+        <div class="resource-grid">
+          <article class="resource-card" data-filter-item>
+            <h3>Universal Law of Gravitation</h3>
+            <span class="formula">F = Gm<sub>1</sub>m<sub>2</sub> / r²</span>
+            <p><strong>Meaning:</strong> Magnitude of the attractive force between two masses separated by distance r between their centres.</p>
+            <p><strong>Use:</strong> The inverse-square relationship applies to point masses and spherically symmetric bodies. Force is in newtons (N).</p>
+          </article>
+          <article class="resource-card" data-filter-item>
+            <h3>Kepler's Third Law</h3>
+            <span class="formula">T² = 4π²a³ / [G(M + m)]</span>
+            <p><strong>Meaning:</strong> T is orbital period, a is the semimajor axis, and M and m are the orbiting masses.</p>
+            <p><strong>Use:</strong> For a small body orbiting a much larger mass, it is often approximated as T² ≈ 4π²a³/(GM).</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="realm-section" aria-labelledby="scroll-dragonstone">
+        <h2 class="realm-heading" id="scroll-dragonstone"><span>III.</span> DRAGONSTONE — Electricity and Electric Charge</h2>
+        <div class="resource-grid">
+          <article class="resource-card" data-filter-item>
+            <h3>Quantization of Charge</h3>
+            <span class="formula">Q = ne</span>
+            <p><strong>Meaning:</strong> Net charge Q is an integer multiple n of the elementary charge e.</p>
+            <p><strong>Use:</strong> For charge transfer by whole electrons or protons. Charge is measured in coulombs (C); e ≈ 1.602 × 10<sup>−19</sup> C.</p>
+          </article>
+          <article class="resource-card" data-filter-item>
+            <h3>Electric Current</h3>
+            <span class="formula">I = ΔQ / Δt</span>
+            <p><strong>Meaning:</strong> Rate at which charge passes a point in a circuit.</p>
+            <p><strong>Use:</strong> For average current over a time interval. Current is measured in amperes (A), where 1 A = 1 C/s.</p>
+          </article>
+          <article class="resource-card" data-filter-item>
+            <h3>Charge Conservation</h3>
+            <p><strong>Principle:</strong> In an isolated system, total electric charge remains constant. Charge can move between objects, but it is not created or destroyed in ordinary charging processes.</p>
+            <p><strong>Key terms:</strong> Like charges repel; unlike charges attract. The SI unit of charge is the coulomb (C).</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="realm-section" aria-labelledby="scroll-crownlands">
+        <h2 class="realm-heading" id="scroll-crownlands"><span>IV.</span> THE CROWNLANDS — Electric Force and Electric Fields</h2>
+        <div class="resource-grid">
+          <article class="resource-card" data-filter-item>
+            <h3>Coulomb's Law</h3>
+            <span class="formula">F = k|q<sub>1</sub>q<sub>2</sub>| / r²</span>
+            <p><strong>Meaning:</strong> Magnitude of the electrostatic force between two point charges.</p>
+            <p><strong>Use:</strong> Determine force size, then use charge signs to identify attraction or repulsion. Force is in N; charge in C; distance in m.</p>
+          </article>
+          <article class="resource-card" data-filter-item>
+            <h3>Electric Field</h3>
+            <span class="formula">E = F / q<sub>test</sub> &nbsp; · &nbsp; E = k|Q| / r²</span>
+            <p><strong>Meaning:</strong> Force per unit positive test charge; the second expression is the field magnitude from a point charge.</p>
+            <p><strong>Use:</strong> Find a field at a point or calculate force using F = qE. Unit: N/C (equivalent to V/m).</p>
+          </article>
+          <article class="resource-card" data-filter-item>
+            <h3>Electric Flux</h3>
+            <span class="formula">Φ<sub>E</sub> = EA cos θ</span>
+            <p><strong>Meaning:</strong> For a uniform field and flat surface, flux depends on the angle between the field and the surface's area vector.</p>
+            <p><strong>Use:</strong> For more complex surfaces, consider the field over small area elements. Unit: N·m²/C.</p>
+          </article>
+          <article class="resource-card" data-filter-item>
+            <h3>Gauss's Law</h3>
+            <span class="formula">∮ E · dA = Q<sub>enclosed</sub> / ε<sub>0</sub></span>
+            <p><strong>Meaning:</strong> Net electric flux through a closed surface is set by the enclosed charge.</p>
+            <p><strong>Use:</strong> Especially useful for finding fields with spherical, cylindrical, or planar symmetry. ε<sub>0</sub> is the vacuum permittivity.</p>
+          </article>
+          <article class="resource-card" data-filter-item>
+            <h3>Superposition of Electric Fields</h3>
+            <span class="formula">E<sub>net</sub> = ΣE<sub>i</sub></span>
+            <p><strong>Meaning:</strong> The net field is the vector sum of the fields from each source charge.</p>
+            <p><strong>Use:</strong> Determine direction as well as magnitude when combining contributions. Electric field is measured in N/C.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="realm-section" aria-labelledby="scroll-citadel">
+        <h2 class="realm-heading" id="scroll-citadel"><span>V.</span> THE CITADEL — Electric Potential and Capacitance</h2>
+        <div class="resource-grid">
+          <article class="resource-card" data-filter-item>
+            <h3>Electric Potential Energy</h3>
+            <span class="formula">U = kqQ / r</span>
+            <p><strong>Meaning:</strong> Potential energy of two point charges, with zero chosen at infinite separation.</p>
+            <p><strong>Use:</strong> The signs of q and Q determine whether U is positive or negative. Energy is measured in joules (J).</p>
+          </article>
+          <article class="resource-card" data-filter-item>
+            <h3>Electric Potential Difference</h3>
+            <span class="formula">ΔV = ΔU / q</span>
+            <p><strong>Meaning:</strong> Change in electric potential energy per unit charge.</p>
+            <p><strong>Use:</strong> Relate energy change to voltage: ΔU = qΔV. Potential difference is measured in volts (V), where 1 V = 1 J/C.</p>
+          </article>
+          <article class="resource-card" data-filter-item>
+            <h3>Potential from a Point Charge</h3>
+            <span class="formula">V = kQ / r</span>
+            <p><strong>Meaning:</strong> Electric potential at distance r from a point charge Q, taking zero potential at infinity.</p>
+            <p><strong>Use:</strong> Potential is a scalar, so contributions from multiple point charges add algebraically. Unit: V.</p>
+          </article>
+          <article class="resource-card" data-filter-item>
+            <h3>Capacitance</h3>
+            <span class="formula">C = Q / ΔV</span>
+            <p><strong>Meaning:</strong> Charge stored per potential difference across a capacitor.</p>
+            <p><strong>Use:</strong> For an ideal parallel-plate capacitor, C = κε<sub>0</sub>A/d. Capacitance is measured in farads (F), equivalent to C/V.</p>
+          </article>
+          <article class="resource-card" data-filter-item>
+            <h3>Energy Stored in a Capacitor</h3>
+            <span class="formula">U = ½C(ΔV)²</span>
+            <p><strong>Meaning:</strong> Energy stored in a charged capacitor.</p>
+            <p><strong>Use:</strong> Equivalent forms are U = ½QΔV and U = Q²/(2C). Energy is measured in joules (J).</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="realm-section" aria-labelledby="units">
+        <h2 class="realm-heading" id="units">KEY TERMS AND SI UNITS</h2>
+        <div class="resource-grid">
+          <article class="resource-card" data-filter-item><h3>Mass, Force, and Weight</h3><p>Mass measures inertia in kilograms (kg). Force is measured in newtons (N), where 1 N = 1 kg·m/s². Weight is the gravitational force on an object: W = mg.</p></article>
+          <article class="resource-card" data-filter-item><h3>Torque and Rotation</h3><p>Torque is a turning effect measured in newton-metres (N·m). Angular velocity is measured in radians per second (rad/s); angular momentum in kg·m²/s.</p></article>
+          <article class="resource-card" data-filter-item><h3>Charge and Current</h3><p>Electric charge is measured in coulombs (C). Current is charge flow per time, measured in amperes (A), with 1 A = 1 C/s.</p></article>
+          <article class="resource-card" data-filter-item><h3>Field, Potential, and Energy</h3><p>Electric field is measured in newtons per coulomb (N/C) or volts per metre (V/m). Potential is measured in volts (V = J/C); energy in joules (J).</p></article>
+          <article class="resource-card" data-filter-item><h3>Capacitance and Flux</h3><p>Capacitance is measured in farads (F = C/V). Electric flux is measured in N·m²/C.</p></article>
+        </div>
+      </section>
+
+      <section class="realm-section" aria-labelledby="constants">
+        <h2 class="realm-heading" id="constants">USEFUL CONSTANTS</h2>
+        <div class="resource-grid">
+          <article class="resource-card" data-filter-item><h3>Universal Gravitational Constant</h3><span class="formula">G ≈ 6.674 × 10<sup>−11</sup> N·m²/kg²</span><p>Used in Newton's law of universal gravitation.</p></article>
+          <article class="resource-card" data-filter-item><h3>Coulomb Constant</h3><span class="formula">k ≈ 8.988 × 10<sup>9</sup> N·m²/C²</span><p>In vacuum, k = 1/(4πε<sub>0</sub>).</p></article>
+          <article class="resource-card" data-filter-item><h3>Vacuum Permittivity</h3><span class="formula">ε<sub>0</sub> ≈ 8.854 × 10<sup>−12</sup> C²/(N·m²)</span><p>Appears in Coulomb's constant and Gauss's law.</p></article>
+          <article class="resource-card" data-filter-item><h3>Elementary Charge</h3><span class="formula">e ≈ 1.602 × 10<sup>−19</sup> C</span><p>Magnitude of the charge of a proton or electron.</p></article>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p class="brand">INTO THE KNOWN AND UNKNOWN</p>
+      <p>A Song of Force and Flame · General Physics Reviewer</p>
+      <p><a href="homepage.html">Return to the homepage</a></p>
+    </div>
+  </footer>
+  <script src="site.js" defer></script>
+</body>
+</html>

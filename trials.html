@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Supplementary interactive General Physics practice quizzes organized by topic.">
+  <title>Dragon's Trials | Into the Known &amp; Unknown</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <nav class="navbar" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a class="brand" href="homepage.html" aria-label="Into the Known &amp; Unknown home">INTO THE KNOWN &amp; UNKNOWN</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="homepage.html">Home</a>
+        <a href="realms.html">The Five Realms</a>
+        <a href="simulations.html">The Simulation Chamber</a>
+        <a href="scrolls.html">Maester's Scrolls</a>
+        <a href="counsel.html">The Maester's Counsel</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <div class="eyebrow">PRACTICE, CHECK, LEARN</div>
+      <h1>DRAGON'S TRIALS</h1>
+      <p>These supplementary practice activities are for learning and review, not official school assessments. Choose a realm, try each question, and reveal the worked explanation after submitting your answer.</p>
+    </div>
+  </header>
+
+  <main class="page-content" id="main-content" tabindex="-1">
+    <div class="container">
+      <section class="quiz-panel" aria-labelledby="quiz-title">
+        <h2 id="quiz-title">Choose Your Physics Realm</h2>
+        <div class="quiz-controls">
+          <div>
+            <label class="resource-label" for="quiz-realm">Select a topic</label>
+            <select class="select-field" id="quiz-realm">
+              <option value="all">All five realms</option>
+              <option value="north">The Northern Kingdom — Equilibrium and Rotational Motion</option>
+              <option value="storm">The Stormlands — Gravitation and Planetary Motion</option>
+              <option value="dragonstone">Dragonstone — Electricity and Electric Charge</option>
+              <option value="crownlands">The Crownlands — Electric Force and Electric Fields</option>
+              <option value="citadel">The Citadel — Electric Potential and Capacitance</option>
+            </select>
+          </div>
+          <button class="resource-button" id="start-quiz" type="button">START PRACTICE</button>
+        </div>
+
+        <p class="quiz-score" id="quiz-score" aria-live="polite">Score: 0 / 0</p>
+        <div id="quiz-content" aria-live="polite">
+          <p>Choose a realm to begin. Each topic includes a conceptual question and a worked application.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p class="brand">INTO THE KNOWN AND UNKNOWN</p>
+      <p>A Song of Force and Flame · Supplementary Physics Practice</p>
+      <p><a href="homepage.html">Return to the homepage</a></p>
+    </div>
+  </footer>
+  <script src="site.js" defer></script>
+  <script src="trials.js" defer></script>
+</body>
+</html>

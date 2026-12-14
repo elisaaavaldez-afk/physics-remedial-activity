@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Find student-friendly explanations and study guidance for common Physics questions.">
+  <title>The Maester's Counsel | Into the Known &amp; Unknown</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <nav class="navbar" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a class="brand" href="homepage.html" aria-label="Into the Known &amp; Unknown home">INTO THE KNOWN &amp; UNKNOWN</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="homepage.html">Home</a>
+        <a href="realms.html">The Five Realms</a>
+        <a href="simulations.html">The Simulation Chamber</a>
+        <a href="scrolls.html">Maester's Scrolls</a>
+        <a href="trials.html">Dragon's Trials</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <div class="eyebrow">QUESTIONS ARE PART OF THE JOURNEY</div>
+      <h1>THE MAESTER'S COUNSEL</h1>
+      <p>Physics becomes easier when you know what to look for. Browse common questions by realm, or search for a concept, formula, or problem-solving tip.</p>
+      <a class="resource-button" href="#ask-question">ANY MORE QUESTIONS?</a>
+    </div>
+  </header>
+
+  <main class="page-content" id="main-content" tabindex="-1">
+    <div class="container">
+      <div data-filter-area>
+        <div class="search-wrap">
+          <label class="resource-label" for="counsel-search">Search the counsel</label>
+          <input class="search-field" id="counsel-search" type="search" data-filter-input placeholder="Try force, orbit, charge, field, or voltage">
+        </div>
+        <p class="filter-empty" data-filter-empty hidden>No matching questions. Try another term.</p>
+
+        <!-- Add searchable FAQ details under the matching realm section. -->
+        <section class="realm-section" aria-labelledby="faq-north">
+          <h2 class="realm-heading" id="faq-north"><span>I.</span> THE NORTHERN KINGDOM — Equilibrium and Rotational Motion</h2>
+          <div class="faq-list">
+            <details class="faq-item" data-filter-item>
+              <summary>How can an object have forces acting on it and still be in equilibrium?</summary>
+              <div class="faq-answer"><p>Equilibrium does not mean there are no forces. It means their vector sum is zero, so the object has no linear acceleration. For rotational equilibrium, the net torque must also be zero.</p></div>
+            </details>
+            <details class="faq-item" data-filter-item>
+              <summary>Why does pushing a door near its handle work better?</summary>
+              <div class="faq-answer"><p>Torque depends on force and perpendicular distance from the pivot. The handle is farther from the hinges, so the same force can produce more torque. Pushing perpendicular to the door also maximizes the turning effect.</p></div>
+            </details>
+            <details class="faq-item" data-filter-item>
+              <summary>Which point should I use when balancing torques?</summary>
+              <div class="faq-answer"><p>Choose a pivot that makes the problem simpler. If several unknown forces act through a particular point, taking torques about that point makes their torque zero because their lever arm is zero.</p></div>
+            </details>
+          </div>
+        </section>
+
+        <section class="realm-section" aria-labelledby="faq-storm">
+          <h2 class="realm-heading" id="faq-storm"><span>II.</span> THE STORMLANDS — Gravitation and Planetary Motion</h2>
+          <div class="faq-list">
+            <details class="faq-item" data-filter-item>
+              <summary>Is mass the same as weight?</summary>
+              <div class="faq-answer"><p>No. Mass measures how much matter an object has and is measured in kilograms. Weight is the gravitational force on that mass, W = mg, and is measured in newtons. Mass stays the same when location changes; weight can change with gravitational field strength.</p></div>
+            </details>
+            <details class="faq-item" data-filter-item>
+              <summary>Why does gravitational force decrease so quickly with distance?</summary>
+              <div class="faq-answer"><p>For point masses, Newton's gravitational law follows an inverse-square relationship. If separation becomes three times larger, force becomes one-ninth as large, assuming the masses stay the same.</p></div>
+            </details>
+            <details class="faq-item" data-filter-item>
+              <summary>What does Kepler's third law tell me?</summary>
+              <div class="faq-answer"><p>For bodies orbiting the same central mass, the square of the orbital period is proportional to the cube of the orbit's semimajor axis. A more distant orbit generally takes longer to complete.</p></div>
+            </details>
+          </div>
+        </section>
+
+        <section class="realm-section" aria-labelledby="faq-dragonstone">
+          <h2 class="realm-heading" id="faq-dragonstone"><span>III.</span> DRAGONSTONE — Electricity and Electric Charge</h2>
+          <div class="faq-list">
+            <details class="faq-item" data-filter-item>
+              <summary>Does rubbing an object create new electric charge?</summary>
+              <div class="faq-answer"><p>In ordinary static charging, rubbing transfers electrons between materials. It does not create net charge; total charge is conserved. One object gains electrons while the other loses them.</p></div>
+            </details>
+            <details class="faq-item" data-filter-item>
+              <summary>How do I know if an object is positively or negatively charged?</summary>
+              <div class="faq-answer"><p>An object is negative if it has an excess of electrons and positive if it has a deficit of electrons compared with its neutral state. Protons usually remain bound in the material while electrons are transferred.</p></div>
+            </details>
+            <details class="faq-item" data-filter-item>
+              <summary>What is the difference between charge and current?</summary>
+              <div class="faq-answer"><p>Charge is a property of particles and is measured in coulombs. Current describes how quickly charge flows past a point: I = ΔQ/Δt, measured in amperes (coulombs per second).</p></div>
+            </details>
+          </div>
+        </section>
+
+        <section class="realm-section" aria-labelledby="faq-crownlands">
+          <h2 class="realm-heading" id="faq-crownlands"><span>IV.</span> THE CROWNLANDS — Electric Force and Electric Fields</h2>
+          <div class="faq-list">
+            <details class="faq-item" data-filter-item>
+              <summary>Which direction should I draw an electric field?</summary>
+              <div class="faq-answer"><p>At any point, the field points in the direction a positive test charge would be pushed. Field lines point away from positive source charges and toward negative source charges.</p></div>
+            </details>
+            <details class="faq-item" data-filter-item>
+              <summary>How do I combine forces or fields from several charges?</summary>
+              <div class="faq-answer"><p>Use superposition: find each contribution separately, then add them as vectors. Track directions and components; adding magnitudes alone is only correct when all contributions point along the same direction.</p></div>
+            </details>
+            <details class="faq-item" data-filter-item>
+              <summary>When is Gauss's law useful for finding an electric field?</summary>
+              <div class="faq-answer"><p>Gauss's law is always true, but it is especially useful for calculating a field when the charge distribution has strong symmetry, such as spherical, cylindrical, or planar symmetry. Choose a Gaussian surface that matches that symmetry.</p></div>
+            </details>
+          </div>
+        </section>
+
+        <section class="realm-section" aria-labelledby="faq-citadel">
+          <h2 class="realm-heading" id="faq-citadel"><span>V.</span> THE CITADEL — Electric Potential and Capacitance</h2>
+          <div class="faq-list">
+            <details class="faq-item" data-filter-item>
+              <summary>What is the difference between electric potential and potential energy?</summary>
+              <div class="faq-answer"><p>Electric potential is potential energy per unit charge at a location. Potential energy depends on the charge placed there: ΔU = qΔV. Potential is measured in volts (J/C); energy is measured in joules.</p></div>
+            </details>
+            <details class="faq-item" data-filter-item>
+              <summary>How should I choose the right Physics formula?</summary>
+              <div class="faq-answer"><p>Write down what is known and what you need to find, including units. Identify the physical principle that connects them, check the formula's conditions, then rearrange it before substituting values. For multi-step problems, solve for an intermediate quantity first.</p></div>
+            </details>
+            <details class="faq-item" data-filter-item>
+              <summary>What does a dielectric do inside a capacitor?</summary>
+              <div class="faq-answer"><p>A dielectric is an insulating material. When it fills the gap between capacitor plates, it increases capacitance compared with vacuum for the same geometry. For an isolated capacitor, charge stays fixed while voltage changes; if connected to a battery, voltage is fixed and charge can change.</p></div>
+            </details>
+          </div>
+        </section>
+      </div>
+
+      <section class="realm-section" id="ask-question" aria-labelledby="ask-question-heading">
+        <h2 class="realm-heading" id="ask-question-heading">ANY MORE QUESTIONS?</h2>
+        <div class="resource-card">
+          <a class="resource-button contact-button" href="mailto:elisaaa.valdez@gmail.com?subject=Physics%20Website%20Inquiry%20%E2%80%93%20A%20Song%20of%20Force%20and%20Flame&amp;body=Hello%21%0A%0AI%20have%20a%20question%20or%20concern%20regarding%20the%20Physics%20learning%20resources%20on%20A%20Song%20of%20Force%20and%20Flame.%0A%0AMy%20question%20is%3A%0A%0A%5BPlease%20type%20your%20question%20here.%5D%0A%0AThank%20you%21">SEND AN INQUIRY</a>
+          <p class="contact-caption">Have a question that remains unanswered? Send me an email inquiry.</p>
+          <div class="contact-fallback">
+            <p>If no email application opens, you can email me directly at <a class="contact-address" href="mailto:elisaaa.valdez@gmail.com">elisaaa.valdez@gmail.com</a>.</p>
+            <button class="resource-button" id="copy-email" type="button">COPY EMAIL ADDRESS</button>
+            <p class="copy-status" id="copy-email-status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="realm-section" aria-labelledby="study-tips">
+        <h2 class="realm-heading" id="study-tips">A FEW STEADY STUDY HABITS</h2>
+        <div class="resource-grid">
+          <article class="resource-card"><h3>Draw before calculating</h3><p>Sketch forces, pivots, charges, or orbit paths. A clear diagram often shows which directions and relationships matter.</p></article>
+          <article class="resource-card"><h3>Keep units in every step</h3><p>Convert to SI units before substituting and carry units through your calculation. They can reveal a mistaken equation or conversion early.</p></article>
+          <article class="resource-card"><h3>Check whether the answer makes sense</h3><p>Estimate the scale, check significant figures, and ask whether the direction and sign agree with the physical situation.</p></article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p class="brand">INTO THE KNOWN AND UNKNOWN</p>
+      <p>A Song of Force and Flame · General Physics Reviewer</p>
+      <p><a href="homepage.html">Return to the homepage</a></p>
+    </div>
+  </footer>
+  <script src="site.js" defer></script>
+  <script src="contact.js" defer></script>
+</body>
+</html>
